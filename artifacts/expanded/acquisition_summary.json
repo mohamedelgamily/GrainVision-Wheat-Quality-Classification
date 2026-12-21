@@ -1,0 +1,91 @@
+{
+  "source": "https://binfo.usask.ca/Projects/WheatSeedBelt/WHEATSEEDBELT.zip",
+  "archive_bytes": 28685195665,
+  "etag": "\"64d6accc-6adc55991\"",
+  "official_labeled": 3923,
+  "eligible": 3325,
+  "excluded": {
+    "shared_accession_prefix": 352,
+    "different_belt": 246
+  },
+  "counts": {
+    "train": {
+      "FDK": 272,
+      "Healthy": 137,
+      "Unhealthy": 442
+    },
+    "validation": {
+      "FDK": 127,
+      "Healthy": 46,
+      "Unhealthy": 194
+    },
+    "test": {
+      "FDK": 248,
+      "Healthy": 883,
+      "Unhealthy": 976
+    }
+  },
+  "groups": {
+    "train": [
+      "101",
+      "120",
+      "125",
+      "139",
+      "177",
+      "33",
+      "51",
+      "56"
+    ],
+    "validation": [
+      "32",
+      "63",
+      "71",
+      "83"
+    ],
+    "test": [
+      "108",
+      "109",
+      "112",
+      "117",
+      "127",
+      "162",
+      "164",
+      "165",
+      "166",
+      "171",
+      "178",
+      "180",
+      "197",
+      "2",
+      "204",
+      "40",
+      "46",
+      "60",
+      "7",
+      "90"
+    ]
+  },
+  "index_sha256": "f6789fe44a179ebca240ac61b28bcc495641bba8b3d4ef950c45610e170995f9",
+  "annotation_prefix_sha256": "9b111c5227c162b19f94849401cefb91e329ebbb350317c2f8e49464c346cf4d",
+  "plan_sha256": "1f4e85acd3134759e64425f289d0db007acc03000f55bf836a36664e0098117c",
+  "last_transfer_preflight": {
+    "previous_captures_reusable": 0,
+    "already_acquired": 1905,
+    "missing": 1420,
+    "missing_compressed_bytes": 10358217123,
+    "free_disk_bytes": 18879848448,
+    "available_ram_bytes": 2547126272,
+    "worker_ram_budget_bytes": 720000000,
+    "estimated_retained_cache_bytes": 997500000
+  },
+  "completed": {
+    "verified": 3325,
+    "matching_preserved_receipts": 905,
+    "additional_verified": 2420,
+    "by_publisher_split": {
+      "train": 851,
+      "validation": 367,
+      "test": 2107
+    }
+  }
+}

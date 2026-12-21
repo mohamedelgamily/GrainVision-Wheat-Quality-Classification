@@ -1,0 +1,27 @@
+{
+  "eligible": 1218,
+  "retained": 1207,
+  "excluded": 11,
+  "groups": [
+    "101",
+    "120",
+    "125",
+    "139",
+    "177",
+    "32",
+    "33",
+    "51",
+    "56",
+    "63",
+    "71",
+    "83"
+  ],
+  "labels": {
+    "FDK": 394,
+    "Unhealthy": 630,
+    "Healthy": 183
+  },
+  "reasons": {
+    "Selected kernel touches the direct-view boundary": 11
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "source_filename": "Grain_Quality_Seed_Grading_V2_Submission.zip",
+  "source_sha256": "59df4ef0a49cef2ec9f86de2c351938c6e393386531f7802003b2ba87d2e83a7",
+  "source_revision": "b5e3d6b",
+  "verified_source_entries": 302,
+  "copied_entries": 274,
+  "excluded_entries": 28,
+  "runtime_update": "Only SQLite artifact location fields and their corresponding runtime manifest URI and checksum."
+}

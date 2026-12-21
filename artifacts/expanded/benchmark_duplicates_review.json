@@ -1,0 +1,295 @@
+{
+  "candidate_sha256": "06f7978b487fa1a9c5a919d9d91e30f3d67e5df92e443fd9660c939ec6cabdc1",
+  "pairs": [
+    {
+      "left": "belt1&101-T&16401081_118",
+      "right": "belt1&180-T&16401081_94",
+      "left_group": "101",
+      "right_group": "180",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a curved channel and a dark basal notch. Right has an angular split crown, a nearly straight side band and a smooth broad face."
+    },
+    {
+      "left": "belt1&101-T&16401081_132",
+      "right": "belt1&171-S&16401081_96",
+      "left_group": "101",
+      "right_group": "171",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a gray midline and a deep side notch near the base. Right has a black upper depression and two separated lower lobes."
+    },
+    {
+      "left": "belt1&120-T&16401081_0",
+      "right": "belt1&171-S&16401081_9",
+      "left_group": "120",
+      "right_group": "171",
+      "crop_distance": 2,
+      "frame_distance": 8,
+      "decision": "distinct",
+      "observation": "Left has a dark discolored basal patch and narrower waist. Right has a wider pale flank and a projecting right basal tooth."
+    },
+    {
+      "left": "belt1&120-T&16401081_117",
+      "right": "belt1&178-T&16401081_32",
+      "left_group": "120",
+      "right_group": "178",
+      "crop_distance": 6,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a gray-brown face with a dark deep lower groove. Right has a broad mottled olive surface and a distinctive torn pale end."
+    },
+    {
+      "left": "belt1&120-T&16401081_117",
+      "right": "belt1&180-T&16401081_137",
+      "left_group": "120",
+      "right_group": "180",
+      "crop_distance": 2,
+      "frame_distance": 10,
+      "decision": "distinct",
+      "observation": "Left narrows to a rounded pale cap with a dark smudge above it. Right has a pronounced diagonal fold breaking through the lower tip and a pale upper flank."
+    },
+    {
+      "left": "belt1&120-T&16401081_148",
+      "right": "belt1&109-S&16401081_90",
+      "left_group": "120",
+      "right_group": "109",
+      "crop_distance": 2,
+      "frame_distance": 6,
+      "decision": "distinct",
+      "observation": "Left has an ivory textured basal band and a ragged tip. Right has a smooth reddish-brown face and a closed round base."
+    },
+    {
+      "left": "belt1&120-T&16401081_2",
+      "right": "belt1&178-T&16401081_27",
+      "left_group": "120",
+      "right_group": "178",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a pale granular flared base beside a pinched edge. Right has a dark triangular lower tip and a uniformly narrow striated side."
+    },
+    {
+      "left": "belt1&120-T&16401081_90",
+      "right": "belt1&109-S&16401081_4",
+      "left_group": "120",
+      "right_group": "109",
+      "crop_distance": 6,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a sharp angular crown and continuous rounded base. Right has a round crown, a differently angled main furrow and a stepped split basal border."
+    },
+    {
+      "left": "belt1&120-T&16401081_90",
+      "right": "belt1&165-T&16401081_82",
+      "left_group": "120",
+      "right_group": "165",
+      "crop_distance": 2,
+      "frame_distance": 16,
+      "decision": "distinct",
+      "observation": "Left has a pronounced central depression and a frayed broad base. Right has a smooth solid dorsal surface with an intact oval border."
+    },
+    {
+      "left": "belt1&125-T&16401081_72",
+      "right": "belt1&109-S&16401081_37",
+      "left_group": "125",
+      "right_group": "109",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a golden smooth face and a stepped right shoulder. Right has a dark transverse mark and a rounded intact bottom."
+    },
+    {
+      "left": "belt1&139-S&16401081_19",
+      "right": "belt1&7-T&16401081_57",
+      "left_group": "139",
+      "right_group": "7",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left is golden and slender with a smooth exposed tip. Right is darker and rougher with a broad pronounced central groove."
+    },
+    {
+      "left": "belt1&139-S&16401081_70",
+      "right": "belt1&108-S&16401081_38",
+      "left_group": "139",
+      "right_group": "108",
+      "crop_distance": 2,
+      "frame_distance": 12,
+      "decision": "distinct",
+      "observation": "Left is uniform ochre with a broad convex margin and two tiny basal teeth. Right has a dark longitudinal channel and a rounded intact lower end."
+    },
+    {
+      "left": "belt1&177-T&16401081_24",
+      "right": "belt1&108-S&16401081_1",
+      "left_group": "177",
+      "right_group": "108",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a smooth wide convex contour and a small projecting lower tip. Right has a blunt rounded end with a conspicuously mottled patch."
+    },
+    {
+      "left": "belt1&177-T&16401081_44",
+      "right": "belt1&112-T&16401081_70",
+      "left_group": "177",
+      "right_group": "112",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a fine-textured flat face with a broad top. Right has a triangular dark crown and a pronounced channel on its left side."
+    },
+    {
+      "left": "belt1&32-S&16401081_65",
+      "right": "belt1&2-S&16401081_75",
+      "left_group": "32",
+      "right_group": "2",
+      "crop_distance": 2,
+      "frame_distance": 12,
+      "decision": "distinct",
+      "observation": "Left is ochre and smooth with a relatively flat horizontal seam. Right is gray, strongly striated and tapering on both ends."
+    },
+    {
+      "left": "belt1&51-S&16401081_32",
+      "right": "belt1&112-T&16401081_60",
+      "left_group": "51",
+      "right_group": "112",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a smooth unbroken central face. Right has a large open dark cavity with a visibly hollow profile."
+    },
+    {
+      "left": "belt1&51-S&16401081_55",
+      "right": "belt1&180-T&16401081_121",
+      "left_group": "51",
+      "right_group": "180",
+      "crop_distance": 2,
+      "frame_distance": 10,
+      "decision": "distinct",
+      "observation": "Left has an orange center and elongated pale lower projection. Right has spotted darker surface texture and a smaller straight lower tip."
+    },
+    {
+      "left": "belt1&51-S&16401081_80",
+      "right": "belt1&197-S&16401081_27",
+      "left_group": "51",
+      "right_group": "197",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a narrow regular outline and smooth tight crown. Right has a pronounced notch between crown lobes and a broader bulging flank."
+    },
+    {
+      "left": "belt1&56-T&16401081_74",
+      "right": "belt1&46-S&16401081_6",
+      "left_group": "56",
+      "right_group": "46",
+      "crop_distance": 6,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left is narrow with a gently rounded shoulder and unbroken lower edge. Right has an abrupt upper lateral notch and a broad blunt asymmetric base."
+    },
+    {
+      "left": "belt1&56-T&16401081_77",
+      "right": "belt1&180-T&16401081_103",
+      "left_group": "56",
+      "right_group": "180",
+      "crop_distance": 2,
+      "frame_distance": 8,
+      "decision": "distinct",
+      "observation": "Left has an angular upper shoulder and a shallow midline ridge. Right has a broader rounded crown and pronounced fine mottling across the face."
+    },
+    {
+      "left": "belt1&63-S&16401081_120",
+      "right": "belt1&127-S&16401081_82",
+      "left_group": "63",
+      "right_group": "127",
+      "crop_distance": 2,
+      "frame_distance": 12,
+      "decision": "distinct",
+      "observation": "Left has a pale mottled lower patch and a symmetrical rounded cap. Right has a smooth darker surface and a narrow pale rim on one side."
+    },
+    {
+      "left": "belt1&63-S&16401081_50",
+      "right": "belt1&165-T&16401081_30",
+      "left_group": "63",
+      "right_group": "165",
+      "crop_distance": 2,
+      "frame_distance": 12,
+      "decision": "distinct",
+      "observation": "Left has a strong long groove and a pointed crown. Right has an open rounded lateral face, a broad end and a different silhouette in the mirror."
+    },
+    {
+      "left": "belt1&63-S&16401081_56",
+      "right": "belt1&112-T&16401081_53",
+      "left_group": "63",
+      "right_group": "112",
+      "crop_distance": 6,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a continuous outer face and blunt broad base. Right has a strong open depression dividing its length and sharper ends."
+    },
+    {
+      "left": "belt1&71-S&16401081_72",
+      "right": "belt1&112-T&16401081_6",
+      "left_group": "71",
+      "right_group": "112",
+      "crop_distance": 2,
+      "frame_distance": 12,
+      "decision": "distinct",
+      "observation": "Left has an open narrow cleft splitting nearly the full length. Right has a solid smooth face with a pale base and a broader elliptical profile."
+    },
+    {
+      "left": "belt1&71-S&16401081_74",
+      "right": "belt1&90-T&16401081_33",
+      "left_group": "71",
+      "right_group": "90",
+      "crop_distance": 2,
+      "frame_distance": 4,
+      "decision": "distinct",
+      "observation": "Left has a dark mottled upper half and attenuated tip. Right is uniformly lighter and has a long open crease near the lower extremity."
+    },
+    {
+      "left": "belt1&71-S&16401081_82",
+      "right": "belt1&180-T&16401081_80",
+      "left_group": "71",
+      "right_group": "180",
+      "crop_distance": 6,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a dark pointed crown and an uninterrupted tall flank. Right has a lighter split upper cap and a short darker furrow at the base."
+    },
+    {
+      "left": "belt1&71-S&16401081_83",
+      "right": "belt1&7-T&16401081_188",
+      "left_group": "71",
+      "right_group": "7",
+      "crop_distance": 2,
+      "frame_distance": 10,
+      "decision": "distinct",
+      "observation": "Left has a narrow elongated cleft with a dark hole in its middle and two slender straight basal teeth. Right has a broad pale crown cap, smoother face and a differently spaced fork."
+    },
+    {
+      "left": "belt1&83-S&16401081_126",
+      "right": "belt1&180-T&16401081_162",
+      "left_group": "83",
+      "right_group": "180",
+      "crop_distance": 2,
+      "frame_distance": 14,
+      "decision": "distinct",
+      "observation": "Left has a broad curved face with a flared scuffed lower end. Right has a sharply defined deep channel and two unequal raised flanks."
+    },
+    {
+      "left": "belt1&83-S&16401081_24",
+      "right": "belt1&7-T&16401081_81",
+      "left_group": "83",
+      "right_group": "7",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a dark isolated pit beside its central crease and a smooth pointed base. Right has a wider cream seam and several abrupt lower-margin notches."
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "left": "belt1&108-S&16401081_11",
+    "right": "belt1&165-T&16401081_165",
+    "left_group": "108",
+    "right_group": "165",
+    "crop_distance": 4,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&108-S&16401081_148",
+    "right": "belt1&109-S&16401081_163",
+    "left_group": "108",
+    "right_group": "109",
+    "crop_distance": 2,
+    "frame_distance": 10
+  },
+  {
+    "left": "belt1&108-S&16401081_156",
+    "right": "belt1&7-T&16401081_205",
+    "left_group": "108",
+    "right_group": "7",
+    "crop_distance": 2,
+    "frame_distance": 14
+  },
+  {
+    "left": "belt1&108-S&16401081_164",
+    "right": "belt1&127-S&16401081_214",
+    "left_group": "108",
+    "right_group": "127",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&108-S&16401081_51",
+    "right": "belt1&112-T&16401081_10",
+    "left_group": "108",
+    "right_group": "112",
+    "crop_distance": 2,
+    "frame_distance": 10
+  },
+  {
+    "left": "belt1&108-S&16401081_57",
+    "right": "belt1&109-S&16401081_97",
+    "left_group": "108",
+    "right_group": "109",
+    "crop_distance": 2,
+    "frame_distance": 4
+  },
+  {
+    "left": "belt1&108-S&16401081_98",
+    "right": "belt1&117-S&16401081_16",
+    "left_group": "108",
+    "right_group": "117",
+    "crop_distance": 2,
+    "frame_distance": 14
+  },
+  {
+    "left": "belt1&109-S&16401081_117",
+    "right": "belt1&46-S&16401081_116",
+    "left_group": "109",
+    "right_group": "46",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&109-S&16401081_35",
+    "right": "belt1&165-T&16401081_251",
+    "left_group": "109",
+    "right_group": "165",
+    "crop_distance": 2,
+    "frame_distance": 12
+  },
+  {
+    "left": "belt1&112-T&16401081_154",
+    "right": "belt1&117-S&16401081_193",
+    "left_group": "112",
+    "right_group": "117",
+    "crop_distance": 2,
+    "frame_distance": 10
+  },
+  {
+    "left": "belt1&112-T&16401081_154",
+    "right": "belt1&178-T&16401081_43",
+    "left_group": "112",
+    "right_group": "178",
+    "crop_distance": 2,
+    "frame_distance": 6
+  },
+  {
+    "left": "belt1&112-T&16401081_154",
+    "right": "belt1&180-T&16401081_49",
+    "left_group": "112",
+    "right_group": "180",
+    "crop_distance": 6,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&112-T&16401081_60",
+    "right": "belt1&180-T&16401081_74",
+    "left_group": "112",
+    "right_group": "180",
+    "crop_distance": 2,
+    "frame_distance": 8
+  },
+  {
+    "left": "belt1&112-T&16401081_92",
+    "right": "belt1&204-S&16401081_19",
+    "left_group": "112",
+    "right_group": "204",
+    "crop_distance": 2,
+    "frame_distance": 14
+  },
+  {
+    "left": "belt1&117-S&16401081_193",
+    "right": "belt1&178-T&16401081_43",
+    "left_group": "117",
+    "right_group": "178",
+    "crop_distance": 2,
+    "frame_distance": 6
+  },
+  {
+    "left": "belt1&117-S&16401081_24",
+    "right": "belt1&171-S&16401081_56",
+    "left_group": "117",
+    "right_group": "171",
+    "crop_distance": 2,
+    "frame_distance": 12
+  },
+  {
+    "left": "belt1&127-S&16401081_143",
+    "right": "belt1&7-T&16401081_205",
+    "left_group": "127",
+    "right_group": "7",
+    "crop_distance": 2,
+    "frame_distance": 6
+  },
+  {
+    "left": "belt1&127-S&16401081_49",
+    "right": "belt1&7-T&16401081_205",
+    "left_group": "127",
+    "right_group": "7",
+    "crop_distance": 2,
+    "frame_distance": 8
+  },
+  {
+    "left": "belt1&165-T&16401081_135",
+    "right": "belt1&2-S&16401081_18",
+    "left_group": "165",
+    "right_group": "2",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&165-T&16401081_135",
+    "right": "belt1&7-T&16401081_162",
+    "left_group": "165",
+    "right_group": "7",
+    "crop_distance": 6,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&165-T&16401081_65",
+    "right": "belt1&171-S&16401081_76",
+    "left_group": "165",
+    "right_group": "171",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&165-T&16401081_87",
+    "right": "belt1&166-S&16401081_62",
+    "left_group": "165",
+    "right_group": "166",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&166-S&16401081_32",
+    "right": "belt1&178-T&16401081_61",
+    "left_group": "166",
+    "right_group": "178",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&171-S&16401081_127",
+    "right": "belt1&2-S&16401081_15",
+    "left_group": "171",
+    "right_group": "2",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&178-T&16401081_9",
+    "right": "belt1&46-S&16401081_42",
+    "left_group": "178",
+    "right_group": "46",
+    "crop_distance": 8,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&197-S&16401081_27",
+    "right": "belt1&90-T&16401081_21",
+    "left_group": "197",
+    "right_group": "90",
+    "crop_distance": 6,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&2-S&16401081_18",
+    "right": "belt1&7-T&16401081_162",
+    "left_group": "2",
+    "right_group": "7",
+    "crop_distance": 6,
+    "frame_distance": 0
+  },
+  {
+    "left": "belt1&46-S&16401081_14",
+    "right": "belt1&90-T&16401081_39",
+    "left_group": "46",
+    "right_group": "90",
+    "crop_distance": 8,
+    "frame_distance": 0
+  }
+]

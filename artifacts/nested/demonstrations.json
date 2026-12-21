@@ -1,0 +1,23 @@
+[
+  {
+    "sample_id": "belt1&101-T&16401081_1",
+    "label": "FDK",
+    "group": 101,
+    "image": "2c837e64e9d729afc2acfa69.png",
+    "png_sha256": "876f6037e8dca327a56b0cea79a29607b2a1f66f24ed116a155841214c389db4"
+  },
+  {
+    "sample_id": "belt1&101-T&16401081_100",
+    "label": "Unhealthy",
+    "group": 101,
+    "image": "07365984ff7acfd326e8f2f1.png",
+    "png_sha256": "968445bb3af44af330de3926c57cbe083927ff92c648cbedcd05cb1ba914d6ba"
+  },
+  {
+    "sample_id": "belt1&101-T&16401081_108",
+    "label": "Healthy",
+    "group": 101,
+    "image": "d569374fa12544a59e78ead1.png",
+    "png_sha256": "f231316df3612e75f01867ab8dae867f516bf271fbf880fd15c1b382a0386595"
+  }
+]

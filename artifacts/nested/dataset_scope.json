@@ -1,0 +1,238 @@
+{
+  "published": 40420,
+  "labeled": 3923,
+  "unlabeled": 36497,
+  "eligible": 3325,
+  "retained": 3311,
+  "exclusions": {
+    "shared_accession_prefix": 352,
+    "different_belt": 246
+  },
+  "preprocessing_rejected": 14,
+  "labeled_percent": 9.705591291439882,
+  "retained_labeled_percent": 84.39969411164925,
+  "retained_eligible_percent": 99.57894736842105,
+  "publisher_partitions": {
+    "train": {
+      "FDK": 392,
+      "Healthy": 302,
+      "Unhealthy": 637
+    },
+    "validation": {
+      "FDK": 127,
+      "Healthy": 164,
+      "Unhealthy": 194
+    },
+    "test": {
+      "FDK": 248,
+      "Healthy": 883,
+      "Unhealthy": 976
+    }
+  },
+  "archive_capture_members": 3923,
+  "archive_other_members": [
+    "Test.csv",
+    "Train.csv",
+    "Valid.csv"
+  ],
+  "archive_identity": {
+    "source": "https://binfo.usask.ca/Projects/WheatSeedBelt/WHEATSEEDBELT.zip",
+    "etag": "\"64d6accc-6adc55991\"",
+    "archive_bytes": 28685195665,
+    "index_sha256": "f6789fe44a179ebca240ac61b28bcc495641bba8b3d4ef950c45610e170995f9",
+    "annotation_prefix_sha256": "9b111c5227c162b19f94849401cefb91e329ebbb350317c2f8e49464c346cf4d",
+    "plan_sha256": "1f4e85acd3134759e64425f289d0db007acc03000f55bf836a36664e0098117c"
+  },
+  "publisher_paper_sha256": "391fa9e8524d38c4832c1d9aa08aac931deab38def543a785aacb3f88dc1b720",
+  "retained_classes": {
+    "Unhealthy": 1606,
+    "Healthy": 1064,
+    "FDK": 641
+  },
+  "retained_by_group": {
+    "101": {
+      "FDK": 43,
+      "Healthy": 31,
+      "Unhealthy": 42
+    },
+    "108": {
+      "FDK": 5,
+      "Healthy": 76,
+      "Unhealthy": 48
+    },
+    "109": {
+      "FDK": 4,
+      "Healthy": 65,
+      "Unhealthy": 49
+    },
+    "112": {
+      "FDK": 20,
+      "Healthy": 122,
+      "Unhealthy": 25
+    },
+    "117": {
+      "FDK": 4,
+      "Healthy": 65,
+      "Unhealthy": 80
+    },
+    "120": {
+      "FDK": 28,
+      "Healthy": 29,
+      "Unhealthy": 70
+    },
+    "125": {
+      "FDK": 29,
+      "Healthy": 28,
+      "Unhealthy": 41
+    },
+    "127": {
+      "FDK": 4,
+      "Healthy": 134,
+      "Unhealthy": 43
+    },
+    "139": {
+      "FDK": 71,
+      "Healthy": 0,
+      "Unhealthy": 75
+    },
+    "162": {
+      "FDK": 5,
+      "Healthy": 0,
+      "Unhealthy": 10
+    },
+    "164": {
+      "FDK": 2,
+      "Healthy": 7,
+      "Unhealthy": 26
+    },
+    "165": {
+      "FDK": 22,
+      "Healthy": 128,
+      "Unhealthy": 73
+    },
+    "166": {
+      "FDK": 14,
+      "Healthy": 28,
+      "Unhealthy": 107
+    },
+    "171": {
+      "FDK": 31,
+      "Healthy": 12,
+      "Unhealthy": 95
+    },
+    "177": {
+      "FDK": 27,
+      "Healthy": 0,
+      "Unhealthy": 44
+    },
+    "178": {
+      "FDK": 9,
+      "Healthy": 48,
+      "Unhealthy": 23
+    },
+    "180": {
+      "FDK": 24,
+      "Healthy": 65,
+      "Unhealthy": 56
+    },
+    "197": {
+      "FDK": 10,
+      "Healthy": 0,
+      "Unhealthy": 17
+    },
+    "2": {
+      "FDK": 41,
+      "Healthy": 1,
+      "Unhealthy": 29
+    },
+    "204": {
+      "FDK": 18,
+      "Healthy": 3,
+      "Unhealthy": 91
+    },
+    "32": {
+      "FDK": 33,
+      "Healthy": 8,
+      "Unhealthy": 27
+    },
+    "33": {
+      "FDK": 8,
+      "Healthy": 0,
+      "Unhealthy": 28
+    },
+    "40": {
+      "FDK": 1,
+      "Healthy": 4,
+      "Unhealthy": 8
+    },
+    "46": {
+      "FDK": 8,
+      "Healthy": 6,
+      "Unhealthy": 112
+    },
+    "51": {
+      "FDK": 27,
+      "Healthy": 20,
+      "Unhealthy": 57
+    },
+    "56": {
+      "FDK": 37,
+      "Healthy": 29,
+      "Unhealthy": 79
+    },
+    "60": {
+      "FDK": 0,
+      "Healthy": 1,
+      "Unhealthy": 1
+    },
+    "63": {
+      "FDK": 34,
+      "Healthy": 2,
+      "Unhealthy": 73
+    },
+    "7": {
+      "FDK": 5,
+      "Healthy": 114,
+      "Unhealthy": 58
+    },
+    "71": {
+      "FDK": 31,
+      "Healthy": 6,
+      "Unhealthy": 44
+    },
+    "83": {
+      "FDK": 26,
+      "Healthy": 30,
+      "Unhealthy": 50
+    },
+    "90": {
+      "FDK": 20,
+      "Healthy": 2,
+      "Unhealthy": 25
+    }
+  },
+  "retained_by_original_split": {
+    "test": {
+      "FDK": 247,
+      "Healthy": 881,
+      "Unhealthy": 976
+    },
+    "train": {
+      "FDK": 270,
+      "Healthy": 137,
+      "Unhealthy": 436
+    },
+    "validation": {
+      "FDK": 124,
+      "Healthy": 46,
+      "Unhealthy": 194
+    }
+  },
+  "paper": "https://doi.org/10.1109/ICCVW60793.2023.00073",
+  "dataset_page": "https://keyhannajafian.github.io/datasets/wheatseedbelt/",
+  "paper_weighted_f1_percent": {
+    "healthy_vs_unhealthy": 84.29,
+    "fdk_vs_non_fdk": 56.35,
+    "three_class": 68.3
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "sample_id": "belt1&101-T&16401081_1",
+    "reference": "FDK",
+    "prediction": "Unhealthy",
+    "probabilities": {
+      "FDK": 0.309833535794416,
+      "Healthy": 0.27493836250645143,
+      "Unhealthy": 0.4152281016991326
+    },
+    "shap_additivity_error": 0.0
+  },
+  {
+    "sample_id": "belt1&101-T&16401081_100",
+    "reference": "Unhealthy",
+    "prediction": "Unhealthy",
+    "probabilities": {
+      "FDK": 0.41180242512096865,
+      "Healthy": 0.11402293761601497,
+      "Unhealthy": 0.4741746372630165
+    },
+    "shap_additivity_error": 5.551115123125783e-17
+  },
+  {
+    "sample_id": "belt1&101-T&16401081_108",
+    "reference": "Healthy",
+    "prediction": "Healthy",
+    "probabilities": {
+      "FDK": 0.005473870391439304,
+      "Healthy": 0.5678002301912495,
+      "Unhealthy": 0.4267258994173113
+    },
+    "shap_additivity_error": 2.220446049250313e-16
+  }
+]

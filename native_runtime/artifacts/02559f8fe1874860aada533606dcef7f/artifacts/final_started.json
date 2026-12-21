@@ -1,0 +1,6 @@
+{
+  "selection_sha256": "c662fe21f2f4d009bae1c58a7d17653d5e11624591dc8efb573eb22013420f4b",
+  "test_sha256": "d19b1d41b616b1a40a3b44b6c297b9bf51dbec3770173abcfe1407db72925452",
+  "test_manifest_sha256": "11cecb1c5d956e48bee4d486ccb24e4cf5bdb03ba5d053d67936b7377f9d1ae1",
+  "benchmark": "subsequent evaluation on previously used test groups"
+}

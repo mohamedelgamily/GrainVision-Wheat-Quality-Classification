@@ -1,0 +1,15 @@
+{
+  "global_sample_size": 36,
+  "maximum_additivity_error": 4.440892098500626e-16,
+  "alternate_background_global_spearman": 0.9964285714285712,
+  "mean_probability_drop_top_vs_random": [
+    0.5569826485768067,
+    0.04734560190885192
+  ],
+  "examples": {
+    "correct": "belt1&197-S&16401081_12",
+    "incorrect": "belt1&90-T&16401081_47",
+    "uncertain": "belt1&7-T&16401081_182"
+  },
+  "run_id": "c5066ab338fc4a589ed320f846cd6fd1"
+}

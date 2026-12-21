@@ -1,0 +1,145 @@
+{
+  "candidate_sha256": "6ff3f5a853b31c926b468e6c5ebe33c2696e05eeaee3b361a2555702accc32f3",
+  "pairs": [
+    {
+      "left": "belt1&101-T&16401081_118",
+      "right": "belt1&83-S&16401081_5",
+      "left_group": "101",
+      "right_group": "83",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has an uninterrupted pointed upper contour and a continuous groove. Right has a detached-looking crown lobe, a recessed shoulder and a broader lower profile."
+    },
+    {
+      "left": "belt1&101-T&16401081_150",
+      "right": "belt1&139-S&16401081_94",
+      "left_group": "101",
+      "right_group": "139",
+      "crop_distance": 6,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Broad torn crown and mottling on the left versus a smoother crown and deep right-side crease."
+    },
+    {
+      "left": "belt1&101-T&16401081_4",
+      "right": "belt1&139-S&16401081_40",
+      "left_group": "101",
+      "right_group": "139",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Smooth tapered crown and darker body versus forked crown and prominent central line."
+    },
+    {
+      "left": "belt1&101-T&16401081_93",
+      "right": "belt1&51-S&16401081_91",
+      "left_group": "101",
+      "right_group": "51",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Different crown tip, lower endpoint shape and crease geometry."
+    },
+    {
+      "left": "belt1&120-T&16401081_106",
+      "right": "belt1&139-S&16401081_122",
+      "left_group": "120",
+      "right_group": "139",
+      "crop_distance": 2,
+      "frame_distance": 8,
+      "decision": "distinct",
+      "observation": "Long deep central groove on left versus different crown and pale rim on right."
+    },
+    {
+      "left": "belt1&120-T&16401081_146",
+      "right": "belt1&71-S&16401081_86",
+      "left_group": "120",
+      "right_group": "71",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Deep dark side shading and segmented lower contour versus narrower uniform tapered lower tip."
+    },
+    {
+      "left": "belt1&120-T&16401081_151",
+      "right": "belt1&139-S&16401081_137",
+      "left_group": "120",
+      "right_group": "139",
+      "crop_distance": 6,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Large asymmetric dark diagonal seed versus narrow light seed with a notched margin."
+    },
+    {
+      "left": "belt1&120-T&16401081_2",
+      "right": "belt1&56-T&16401081_154",
+      "left_group": "120",
+      "right_group": "56",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Pale granular flared base versus smooth tall brown profile and a differently split crown."
+    },
+    {
+      "left": "belt1&120-T&16401081_2",
+      "right": "belt1&56-T&16401081_74",
+      "left_group": "120",
+      "right_group": "56",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Pale mottled broad lower end versus narrow darker grooved surface."
+    },
+    {
+      "left": "belt1&120-T&16401081_40",
+      "right": "belt1&139-S&16401081_146",
+      "left_group": "120",
+      "right_group": "139",
+      "crop_distance": 2,
+      "frame_distance": 10,
+      "decision": "distinct",
+      "observation": "Left has a dark red side, a small protrusion at the lower left and a distinctly offset upper shoulder. Right has an unbroken rounded lower contour and a paler, broader longitudinal ridge."
+    },
+    {
+      "left": "belt1&139-S&16401081_26",
+      "right": "belt1&177-T&16401081_71",
+      "left_group": "139",
+      "right_group": "177",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Strong straight central groove versus differently angled lighter seed with a lateral protrusion."
+    },
+    {
+      "left": "belt1&139-S&16401081_71",
+      "right": "belt1&71-S&16401081_40",
+      "left_group": "139",
+      "right_group": "71",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left is narrow and ochre with long parallel striations and a pale lower rim. Right is broader in the middle, with coarse mottling and a smoothly rounded base."
+    },
+    {
+      "left": "belt1&139-S&16401081_76",
+      "right": "belt1&83-S&16401081_13",
+      "left_group": "139",
+      "right_group": "83",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a triangular upper tip, a prominent pale central crease and a tapered base. Right has a rounded crown, darker stippling and a fuller, rounder lower contour."
+    },
+    {
+      "left": "belt1&32-S&16401081_65",
+      "right": "belt1&63-S&16401081_100",
+      "left_group": "32",
+      "right_group": "63",
+      "crop_distance": 8,
+      "frame_distance": 0,
+      "decision": "distinct",
+      "observation": "Left has a smooth convex lower edge and a pale broad central surface. Right has an indented jagged lower edge, darker striping and a thicker left shoulder."
+    }
+  ]
+}

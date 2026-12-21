@@ -1,0 +1,84 @@
+{
+  "champion": {
+    "family": "logistic",
+    "features": "normalized",
+    "macro_f1": 0.6171736807023568,
+    "accuracy": 0.6379453189726595,
+    "balanced_accuracy": 0.6645438362672281,
+    "multiclass_log_loss": 0.7592299680479225,
+    "roc_auc_macro_ovr": 0.8340895188695363,
+    "outer_mean": 0.6150981477114468,
+    "outer_sd": 0.021933918887823436,
+    "fit_mean": 0.6812034068512726,
+    "fit_seconds": 0.08781277599700843,
+    "run_id": "55c16f6d27154ab99a75f6e9ea0a17ed",
+    "folds": [
+      0.6182435129740519,
+      0.6355118755118755,
+      0.58409411997742,
+      0.6225430823824397
+    ],
+    "params": {
+      "logisticregression__C": 0.2
+    }
+  },
+  "challenger": {
+    "family": "boosting",
+    "features": "normalized",
+    "macro_f1": 0.6081100654743362,
+    "accuracy": 0.6387738193869097,
+    "balanced_accuracy": 0.6353972965107192,
+    "multiclass_log_loss": 0.7686622786642068,
+    "roc_auc_macro_ovr": 0.8171000236170833,
+    "outer_mean": 0.6053983688174911,
+    "outer_sd": 0.026184981739424552,
+    "fit_mean": 0.841303398868103,
+    "fit_seconds": 1.2239294040009554,
+    "run_id": "a42035dd988f45ec80bb7d350cf9a289",
+    "folds": [
+      0.5945132573187845,
+      0.6279996790770933,
+      0.5734728542258116,
+      0.6256076846482751
+    ],
+    "params": {
+      "l2_regularization": 2.0,
+      "learning_rate": 0.06,
+      "max_leaf_nodes": 5,
+      "min_samples_leaf": 32
+    }
+  },
+  "features": [
+    "area_px",
+    "extent",
+    "perimeter_px",
+    "circularity",
+    "solidity",
+    "axis_ratio",
+    "major_spread_px",
+    "minor_spread_px",
+    "red_chromaticity",
+    "blue_chromaticity",
+    "relative_chroma_iqr",
+    "relative_lightness_iqr",
+    "relative_gradient_median",
+    "relative_gradient_p90",
+    "relative_local_contrast"
+  ],
+  "representation": "normalized",
+  "cv_seed": 42,
+  "experiment_id": "1",
+  "plan_sha256": "1f4e85acd3134759e64425f289d0db007acc03000f55bf836a36664e0098117c",
+  "development_sha256": "b312ed2b95bee35f1cac60552d2a2eb3be210c1542726a8e82ada8c63092d871",
+  "fold_sha256": "5ca6c5ec4395991956efee0c0bc29822db74d2400b7d69f79c10a18b0a9a1bea",
+  "source_revision": "4d465fcf0716056bbdb11f68b4d9f9900c942cff",
+  "code_sha256": {
+    "/Users/mohamedelgamily/Desktop/Grain-Quality-Seed-Grading-V2/src/v2/expanded_experiment.py": "1d2d90f9732e51bc8f1449d64d988f955ed63c1f5dcd2bb84232f6f642594e7d",
+    "src/v2/expanded_features.py": "e320638e5cdeeb26ecb20c33da896a778c1b15707312237ed52a9d09144f3b86",
+    "src/v2/features.py": "fea13f4ce0701a7a16b793abdae5774307895d24359a96640fa844df19c389d7",
+    "scripts/acquire_expanded_wheatseedbelt.py": "383ba679c608de6295d8dbc40693e76b7e132d7b66d9336be663367e6a6ddfba"
+  },
+  "preprocessing_sha256": "e657ce88e617d9155f61412e3214a7dd6f1048a25c91500a605ca6b3458377c2",
+  "selection_tolerance": 0.015,
+  "metric": "nested development out-of-fold macro-F1"
+}

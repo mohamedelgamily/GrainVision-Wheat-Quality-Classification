@@ -1,0 +1,41 @@
+split,label,packet,group,belt,reason,accepted,records
+train,FDK,belt1&101-T,101,belt1,Accepted,True,43
+train,FDK,belt1&120-T,120,belt1,Accepted,True,28
+train,FDK,belt1&120-T,120,belt1,Selected kernel touches the direct-view boundary,False,1
+train,FDK,belt1&125-T,125,belt1,Accepted,True,29
+train,FDK,belt1&125-T,125,belt1,Selected kernel touches the direct-view boundary,False,1
+train,FDK,belt1&139-S,139,belt1,Accepted,True,71
+train,FDK,belt1&177-T,177,belt1,Accepted,True,27
+train,FDK,belt1&33-S,33,belt1,Accepted,True,8
+train,FDK,belt1&51-S,51,belt1,Accepted,True,27
+train,FDK,belt1&56-T,56,belt1,Accepted,True,37
+train,Healthy,belt1&101-T,101,belt1,Accepted,True,31
+train,Healthy,belt1&120-T,120,belt1,Accepted,True,29
+train,Healthy,belt1&125-T,125,belt1,Accepted,True,28
+train,Healthy,belt1&51-S,51,belt1,Accepted,True,20
+train,Healthy,belt1&56-T,56,belt1,Accepted,True,29
+train,Unhealthy,belt1&101-T,101,belt1,Accepted,True,42
+train,Unhealthy,belt1&101-T,101,belt1,Selected kernel touches the direct-view boundary,False,1
+train,Unhealthy,belt1&120-T,120,belt1,Accepted,True,70
+train,Unhealthy,belt1&125-T,125,belt1,Accepted,True,41
+train,Unhealthy,belt1&125-T,125,belt1,Selected kernel touches the direct-view boundary,False,3
+train,Unhealthy,belt1&139-S,139,belt1,Accepted,True,75
+train,Unhealthy,belt1&177-T,177,belt1,Accepted,True,44
+train,Unhealthy,belt1&33-S,33,belt1,Accepted,True,28
+train,Unhealthy,belt1&33-S,33,belt1,Selected kernel touches the direct-view boundary,False,2
+train,Unhealthy,belt1&51-S,51,belt1,Accepted,True,57
+train,Unhealthy,belt1&56-T,56,belt1,Accepted,True,79
+validation,FDK,belt1&32-S,32,belt1,Accepted,True,33
+validation,FDK,belt1&32-S,32,belt1,Selected kernel touches the direct-view boundary,False,2
+validation,FDK,belt1&63-S,63,belt1,Accepted,True,34
+validation,FDK,belt1&63-S,63,belt1,Selected kernel touches the direct-view boundary,False,1
+validation,FDK,belt1&71-S,71,belt1,Accepted,True,31
+validation,FDK,belt1&83-S,83,belt1,Accepted,True,26
+validation,Healthy,belt1&32-S,32,belt1,Accepted,True,8
+validation,Healthy,belt1&63-S,63,belt1,Accepted,True,2
+validation,Healthy,belt1&71-S,71,belt1,Accepted,True,6
+validation,Healthy,belt1&83-S,83,belt1,Accepted,True,30
+validation,Unhealthy,belt1&32-S,32,belt1,Accepted,True,27
+validation,Unhealthy,belt1&63-S,63,belt1,Accepted,True,73
+validation,Unhealthy,belt1&71-S,71,belt1,Accepted,True,44
+validation,Unhealthy,belt1&83-S,83,belt1,Accepted,True,50

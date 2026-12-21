@@ -1,0 +1,30 @@
+# Local Python and JavaScript environments
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private dataset cache and generated local reports
+/.v2/
+/restored_runtime/
+/mlruns/
+/mlartifacts/
+/reports/
+/review/
+/artifacts/expanded/*_features.csv
+*.npy
+*.npz
+*.zip
+*.sqlite
+*.sqlite-*
+!/native_runtime/tracking.sqlite
