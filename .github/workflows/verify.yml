@@ -18,7 +18,7 @@ jobs:
             requirements-v2.txt
             requirements-v2-lock.txt
       - run: python -m scripts.verify_publication_inventory
-      - run: python -m pip install --only-binary=:all: -r requirements-v2.txt -c requirements-v2-lock.txt
+      - run: "python -m pip install --only-binary=:all: -r requirements-v2.txt -c requirements-v2-lock.txt"
       - run: python -m pip check
       - run: python -m pytest tests/v2 -q
       - run: python -m scripts.verify_nested_study
