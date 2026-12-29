@@ -1,0 +1,7 @@
+# GrainVision research checkpoint
+
+The primary study and the two new development runs are frozen. The nine primary checkpoint digests, cohort identities, partition grouping, validation roles, class metrics and uncertainty coverage were recomputed. Neutral ResNet18 is champion. Standard ResNet18 is challenger. Standard EfficientNet-B0 had the highest held-group accuracy at 66.93%. The two lower-rate backbone updates failed the development-only improvement rule. Their artifacts are under `artifacts/research/fine_tuning_followup/` and their recorded local runs under `tracking/followup/`.
+
+The earlier detached primary registry restored all nine run metrics and both alias models with exact inference parity. Current tests passed 22 with three historical fixture skips. A clean frontend build, genuine browser drag-and-drop, API image handling, Grad-CAM for both architectures and notebook execution passed. The official archive index and annotation bytes independently reconcile the 3,923 labels and all 3,311 retained IDs and CRCs. The final reports, competitor comparison, both verified archives and exact deliverable inventory are organized under `deliverables/`, `docs/` and `publication/`.
+
+Ready for Mohamed's independent review. The study's 75–80% target, cross-paper predictive superiority and prospective validation remain open scientific limitations. Publication and hosted CI await the user's approved release process. No remote changes were made.

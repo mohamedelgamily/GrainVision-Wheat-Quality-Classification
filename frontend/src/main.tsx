@@ -15,28 +15,11 @@ const labels: Record<Label, string> = {
 type Example = { id: number; label: Label; available: boolean };
 type Source = { title: string; url: string; file?: File; example?: Example };
 type Analysis = {
-  label: Label; scores: Record<Label, number>; duration_ms: number; features: Record<string, number>;
+  model: string; champion: string; review: boolean; comparison: Record<string,Record<Label,number>>; label: Label; scores: Record<Label, number>; duration_ms: number; features: Record<string, number>;
   stages: Record<"view" | "mask" | "foreground", string>;
 };
-type Explanation = { label: Label; baseline: number; probability: number; contributions: Record<string, number> };
+type Explanation = { label: Label; probability: number; heat: string; overlay: string; inside: number|null };
 type Model = { ready: boolean; model?: string; version?: string };
-const featureInfo: Record<string, [string, string]> = {
-  area_px: ["Kernel area", "Pixels inside the segmented foreground."],
-  extent: ["Bounding-box fill", "Share of the crop’s bounding box occupied by the kernel."],
-  perimeter_px: ["Outline length", "Estimated length of the kernel boundary in pixels."],
-  circularity: ["Circularity", "How close the outline is to a circle."],
-  solidity: ["Solidity", "How completely the kernel fills its convex outline."],
-  axis_ratio: ["Axis ratio", "Relationship between the long and short axes."],
-  major_spread_px: ["Long-axis spread", "Spread of foreground pixels along the dominant axis."],
-  minor_spread_px: ["Short-axis spread", "Spread of foreground pixels across the dominant axis."],
-  red_chromaticity: ["Relative red", "Red share of the measured foreground color."],
-  blue_chromaticity: ["Relative blue", "Blue share of the measured foreground color."],
-  relative_chroma_iqr: ["Color variation", "Relative variation in yellow chroma across the foreground."],
-  relative_lightness_iqr: ["Lightness variation", "Relative range within the middle half of foreground brightness."],
-  relative_gradient_median: ["Typical edge contrast", "Median relative change in brightness between nearby pixels."],
-  relative_gradient_p90: ["Strong edge contrast", "High-percentile relative change in local brightness."],
-  relative_local_contrast: ["Local contrast", "Brightness differences over small foreground neighborhoods."],
-};
 const pct = (v: number) => (v * 100).toFixed(1) + "%";
 const classesCss = (v: Label) => v.toLowerCase();
 const sampleUrl = (v: Example) => `/api/examples/${v.id}/image`;
@@ -54,29 +37,10 @@ function Visual({url, alt, hidden}: {url: string; alt: string; hidden: boolean})
   return hidden ? <div className="redacted"><EyeOff size={22}/><span>Image hidden</span></div> : <img src={url} alt={alt}/>;
 }
 
-function ExplanationView({data}: {data: Explanation}) {
-  const entries = Object.entries(data.contributions).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
-  const scale = Math.max(...entries.map(([, v]) => Math.abs(v)), 0.001);
-  return <>
-    <p className="muted explain-intro">Feature effects on the estimated {labels[data.label].toLowerCase()} probability, relative to development-set reference kernels.</p>
-    <div className="legend"><span><i/>Raised score</span><span><i/>Lowered score</span></div>
-    <div className="contributions">
-      {entries.map(([name, value]) => {
-        const [title, info] = featureInfo[name] ?? [name, name];
-        return <div className="contribution" key={name}>
-          <span title={info}>{title}</span>
-          <div className="signed-track" aria-hidden="true"><i className={value >= 0 ? "positive" : "negative"}
-            style={{width: Math.abs(value) / scale * 50 + "%"}}/></div>
-          <strong>{value >= 0 ? "+" : "−"}{(Math.abs(value) * 100).toFixed(1)} pp</strong>
-        </div>;
-      })}
-    </div>
-    <p className="finding">Reference score <strong>{pct(data.baseline)}</strong><ArrowRight size={14}/> Model score <strong>{pct(data.probability)}</strong></p>
-    <details className="glossary"><summary>What do the features measure?</summary><dl>
-      {entries.map(([k]) => <div key={k}><dt>{(featureInfo[k] ?? [k])[0]}</dt><dd>{(featureInfo[k] ?? [k,k])[1]}</dd></div>)}
-    </dl></details>
-    <small className="muted">SHAP describes how measured features affected this prediction. Its values depend on the reference population and correlated features.</small>
-  </>;
+function ExplanationView({data,hidden}: {data: Explanation; hidden:boolean}) {
+  return <><div className="stages">{[["Grad-CAM heatmap",data.heat],["Grad-CAM overlay",data.overlay]].map(([title,url]) =>
+    <figure key={title}><Visual url={url} hidden={hidden} alt={title}/><figcaption>{title}</figcaption></figure>)}</div>
+    <p>Warm regions contributed positively to the CNN score for {labels[data.label].toLowerCase()}. {data.inside === null ? "No positive activation was measured." : pct(data.inside)+" of positive activation lies inside the kernel mask."} The map has coarse spatial resolution and cannot locate disease.</p></>;
 }
 
 function GrainVision() {
@@ -183,7 +147,7 @@ function GrainVision() {
         <div className="hero-copy">
           <p className="eyebrow"><Wheat size={15}/> AI-Powered Wheat Inspection</p>
           <h1 id="title">Inspect a kernel.</h1>
-          <p>Analyze a wheat conveyor capture and see the appearance scores, segmentation, and features behind its classification.</p>
+          <p>Analyze a wheat conveyor capture and see the appearance scores, segmentation, and visual evidence behind its classification.</p>
           <a href="#inspection" className="hero-action">Start inspection <ArrowDown size={15}/></a>
         </div>
       </section>
@@ -231,7 +195,7 @@ function GrainVision() {
             <div className="result-top"><span><ScanLine size={18}/> Predicted appearance</span><Check size={18}/></div>
             <h3>{labels[result.label]}</h3>
             <p className="result-prob">{pct(result.scores[result.label])}</p><p className="score-caption">Model-estimated probability</p>
-            {source.example && <p className="reference-label">Expert reference · {labels[source.example.label]}</p>}
+            <p>{result.model} · {result.model === result.champion ? "Overall champion" : "Validation-selected CNN"}</p><strong>{result.review ? "Manual review indicated" : "Meets validation confidence threshold"}</strong>{source.example && <p className="reference-label">Expert reference · {labels[source.example.label]}</p>}
             <div className="timing"><Clock3 size={15}/>{Math.round(result.duration_ms)} ms · Preprocessing passed</div>
           </article>
           <article className="result-chart"><h3>Appearance scores</h3>
@@ -242,7 +206,7 @@ function GrainVision() {
             <p className="input-note"><CircleAlert size={16}/> Appearance scores are for research use. Food safety, biological diagnosis, and commercial grade require separate validation.</p>
           </article>
         </div>
-        <div className="result-tools">
+        <div className="result-tools"><details className="tool-content"><summary>Compare CNN predictions</summary>{Object.entries(result.comparison).map(([name,probs])=><p key={name}><strong>{name}</strong> · {classes.map(k=>labels[k]+" "+pct(probs[k])).join(" · ")}</p>)}</details>
           <button className="tool-toggle" onClick={() => setShowProcessing(!showProcessing)} aria-expanded={showProcessing}>
             <span><Layers3 size={19}/> View image processing</span><ChevronDown className={showProcessing ? "rotate" : ""} size={18}/>
           </button>
@@ -251,16 +215,15 @@ function GrainVision() {
               {([["Original capture",source.url],["Detected direct view",result.stages.view],["Segmentation mask",result.stages.mask],["Processed kernel",result.stages.foreground]] as const)
                 .map(([title,url]) => <figure key={title}><Visual url={url} alt={title} hidden={hidden && title !== "Segmentation mask"}/><figcaption>{title}</figcaption></figure>)}
             </div>
-            <details className="glossary"><summary>View extracted features</summary><dl>{Object.entries(result.features).map(([key,value]) =>
-              <div key={key}><dt>{(featureInfo[key] ?? [key])[0]}</dt><dd>{Number(value.toPrecision(5))}</dd></div>)}</dl></details>
+            
           </div>}
           <button className="tool-toggle" onClick={explain} aria-expanded={showExplanation} disabled={busy === "explain"}>
             <span><Sparkles size={19}/> Why this prediction?</span><ChevronDown className={showExplanation ? "rotate" : ""} size={18}/>
           </button>
           {showExplanation && <div className="tool-content" id="explanation">
-            {busy === "explain" && <div className="busy" role="status"><span className="spinner"/> Calculating feature contributions…</div>}
+            {busy === "explain" && <div className="busy" role="status"><span className="spinner"/> Calculating Grad-CAM…</div>}
             {explainError && <p className="issue" role="alert">{explainError}</p>}
-            {explanation && <ExplanationView data={explanation}/>}
+            {explanation && <ExplanationView data={explanation} hidden={hidden}/>}
           </div>}
         </div>
       </section>}
@@ -295,10 +258,10 @@ function GrainVision() {
         <p>Grain Quality and Seed Grading Using Machine Learning</p>
         <p><strong>Mohamed Elgamily</strong> · 202300465<br/><strong>Ibrahim Shalaby</strong> · 202301022</p>
         <h3>Dataset and deployment</h3>
-        <p>WheatSeedBelt describes 40,420 images, including 3,923 expert-labeled captures. The supervised study retained 3,311. The deployed logistic regression is the Experiment A champion, registry version {model?.version ?? "1"}. Experiment B is a complementary exploratory grouped evaluation.</p>
+        <p>WheatSeedBelt describes 40,420 images, including 3,923 expert-labeled captures. The supervised study retained 3,311. The inspection view uses the highest-ranked validation CNN for its prediction and Grad-CAM. The overall champion is selected across the classical and CNN candidates.</p>
         <p>Supports single-kernel images from the released conveyor setup. Other devices, farms, and commercial grading require independent validation.</p>
         <div className="about-links"><a href="https://doi.org/10.1109/ICCVW60793.2023.00073" target="_blank" rel="noreferrer">WheatSeedBelt paper <ArrowUpRight size={15}/></a>
-          <a href="http://127.0.0.1:5002" target="_blank" rel="noreferrer">Local MLflow <ArrowUpRight size={15}/></a></div>
+          <a href="http://127.0.0.1:5003" target="_blank" rel="noreferrer">Local MLflow <ArrowUpRight size={15}/></a></div>
         <p className="credit">Wheat photograph by <a href="https://commons.wikimedia.org/wiki/File:Wheat_on_filed.jpeg" target="_blank" rel="noreferrer">Cynthla</a> · CC0.</p>
       </div>
     </dialog>

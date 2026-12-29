@@ -1,0 +1,42 @@
+resnet18_neutral 8c373e5eebe968a341cd9eb42c3ad24b9b022054c23fd034da904d41c9128a19 accuracy=0.613924 macro_f1=0.610064
+resnet18_standard 6f391f7ceaa91afa4122c9e2a3cf4ad09a605be309b8834e25a9c81d2d8626c4 accuracy=0.629747 macro_f1=0.620857
+efficientnet_b0_neutral 2fa49e6c04337f899baa851b2f5b3375fec30bdbefa673d012e3fbafba15e21f accuracy=0.594937 macro_f1=0.574801
+efficientnet_b0_standard feff8ae4a9f99a003963c01f524caa51aca3bfe4e4d9ad2433c714e4c7b4a55c accuracy=0.669304 macro_f1=0.646422
+logistic 897da146c9fe6edfbc100f512b351f18f260a2b51f45c1101b0fa2ab6e1ce62f accuracy=0.607595 macro_f1=0.609331
+forest 24efc402efd7397c4b4a1a26ba08cd05bd5105fa0b538316746ea1f26fd24ff3 accuracy=0.613924 macro_f1=0.613340
+boosting 07ad8319a727a7d35450f6dec9d3720bcaf179688c8c3b47bdcf1ad65af015dd accuracy=0.617089 macro_f1=0.613758
+majority db9ccb9b02262fb7f6c512ca88db0bc726f623f179759ab6cfbc6431bd55e74c accuracy=0.210443 macro_f1=0.115904
+background_control ae2db61e32d27d7b00c8e4cd60bf56a4ac2ecd3a87338bcb4d04617bc608c681 accuracy=0.330696 macro_f1=0.327445
+            images  groups
+partition                 
+evaluation     632       6
+train         1828      17
+validation     851       9
+label       FDK  Healthy  Unhealthy
+partition                          
+evaluation  166      133        333
+train       265      784        779
+validation  210      147        494
+{
+  "resnet18_neutral": {
+    "selected_epoch": 8,
+    "stage": "head",
+    "final_block_macro_f1": 0.6524115693242462
+  },
+  "resnet18_standard": {
+    "selected_epoch": 5,
+    "stage": "head",
+    "final_block_macro_f1": 0.5348904694068779
+  },
+  "efficientnet_b0_neutral": {
+    "selected_epoch": 2,
+    "stage": "head",
+    "final_block_macro_f1": 0.6026837252270637
+  },
+  "efficientnet_b0_standard": {
+    "selected_epoch": 2,
+    "stage": "head",
+    "final_block_macro_f1": 0.6278636298972998
+  }
+}
+Verified nine checkpoints, both partitions' predictions, validation ranking, class metrics and review coverage.

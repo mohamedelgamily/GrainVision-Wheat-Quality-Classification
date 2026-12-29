@@ -1,0 +1,21 @@
+{
+  "architecture": "efficientnet_b0",
+  "baseline_macro_f1": 0.6540400558116471,
+  "baseline_fdk_recall": 0.6666666666666666,
+  "frozen_baseline_macro_f1": 0.6540400558116471,
+  "warm_forward_median_ms": 22.07773449981687,
+  "checkpoint_sha256": "2295373bd2938b94ba99edbbf620bba3a1ce7dcb58fc8a64486779feb6722a8f",
+  "trainable_parameters": 3702731,
+  "epoch_count": 4,
+  "best": {
+    "epoch": 2,
+    "training_loss": 0.5166240606842369,
+    "validation_loss": 0.6680735349655151,
+    "macro_f1": 0.6403571309497625,
+    "accuracy": 0.6568742655699178,
+    "fdk_recall": 0.780952380952381
+  },
+  "elapsed_seconds": 424.8183049520003,
+  "promising": false,
+  "mlflow_run_id": "9f8f70a9c75343cf8dfab3dfa74801ee"
+}

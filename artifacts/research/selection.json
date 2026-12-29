@@ -1,0 +1,14 @@
+{
+  "champion": "resnet18_neutral",
+  "challenger": "resnet18_standard",
+  "order": [
+    "resnet18_neutral",
+    "resnet18_standard",
+    "efficientnet_b0_neutral",
+    "efficientnet_b0_standard",
+    "logistic",
+    "forest",
+    "boosting",
+    "majority"
+  ]
+}

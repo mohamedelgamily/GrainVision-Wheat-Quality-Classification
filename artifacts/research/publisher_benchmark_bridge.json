@@ -1,0 +1,18 @@
+{
+  "cohort": "Archived Experiment A, original publisher test folders",
+  "official_test_ids": 2107,
+  "accepted_ids": 2104,
+  "correct": 1451,
+  "rejected_ids": [
+    "belt1&112-T&16401081_1",
+    "belt1&127-S&16401081_122",
+    "belt1&197-S&16401081_8"
+  ],
+  "accepted_accuracy": 0.689638783269962,
+  "all_ids_lower": 0.688656858092074,
+  "all_ids_upper": 0.6900806834361651,
+  "published_accuracy": 0.6711,
+  "published_prediction_ids_available": false,
+  "interpretation": "Denominator sensitivity only. This is an older classical fit, with different development eligibility and preprocessing. No paired author predictions; no cross-paper superiority claim.",
+  "archived_prediction_sha256": "d886b6c6a6e5f36b0a47724c2f4798e8b6cc40771e043b10bf039514a3cb34d1"
+}

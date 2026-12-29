@@ -1,0 +1,10 @@
+arm,run_id,alias,version
+resnet18_neutral,f67669446d3f4e56acbf024ffb5ef346,champion,1.0
+resnet18_standard,c4730676cc204d81b71560a9fb414a53,challenger,2.0
+efficientnet_b0_neutral,c24d91fbed4a4d5c8ed0c5c978ac8837,,
+efficientnet_b0_standard,c76fa47f527c45d0a9ea4479ef5398f7,,
+logistic,efcac8cbccdb44b3a773b8e77af1732a,,
+forest,aa7d359a8e79494194f225e03177f682,,
+boosting,6739773db48240f88cf84e58276fc4f1,,
+majority,c3cb59956a1a4b13ae3bb0dddaa59f11,,
+background_control,75a9240c07574dc0a0dc0238026fc88e,,

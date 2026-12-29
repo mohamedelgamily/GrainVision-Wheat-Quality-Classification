@@ -11,4 +11,4 @@ mkdir -p .v2/grainvision/{matplotlib,numba}
 export MPLCONFIGDIR="$PWD/.v2/grainvision/matplotlib"
 export NUMBA_CACHE_DIR="$PWD/.v2/grainvision/numba"
 export OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}" OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-2}"
-exec "$python" -m uvicorn src.v2.grainvision_api:app --host 127.0.0.1 --port "${GRAINVISION_PORT:-8502}"
+exec "$python" -m uvicorn src.v2.research_api:app --host 127.0.0.1 --port "${GRAINVISION_PORT:-8503}"

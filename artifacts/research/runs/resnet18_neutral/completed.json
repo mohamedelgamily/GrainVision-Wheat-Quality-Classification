@@ -1,0 +1,10 @@
+{
+  "macro_f1": 0.675867630022038,
+  "accuracy": 0.699177438307873,
+  "fdk_recall": 0.6238095238095238,
+  "manual_review_below": 0.6928180456161499,
+  "training_validation_seconds": 84.85290231699764,
+  "architecture": "resnet18",
+  "view": "neutral",
+  "best_epoch": 8
+}

@@ -1,0 +1,20 @@
+{
+  "architecture": "resnet18",
+  "baseline_macro_f1": 0.675867630022038,
+  "baseline_fdk_recall": 0.6238095238095238,
+  "frozen_baseline_macro_f1": 0.675867630022038,
+  "warm_forward_median_ms": 36.68582199998127,
+  "checkpoint_sha256": "60cfcdfdc5787d96212d23fb5765e579b246ba1d2cd323ab90cc214a8e9025fe",
+  "trainable_parameters": 8395267,
+  "epoch_count": 3,
+  "best": {
+    "epoch": 1,
+    "training_loss": 0.5101683401855929,
+    "validation_loss": 0.6634336113929749,
+    "macro_f1": 0.6540619811640255,
+    "accuracy": 0.6756756756756757,
+    "fdk_recall": 0.7428571428571429
+  },
+  "elapsed_seconds": 127.24741552500018,
+  "promising": false
+}

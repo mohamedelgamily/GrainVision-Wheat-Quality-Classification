@@ -1,0 +1,4 @@
+Live HTTP status and bundled frontend passed.
+Saved capture predicted Healthy using resnet18_neutral.
+Analyze score 0.89055663; Grad-CAM score 0.89055663.
+Grad-CAM scope is prediction; both returned visualization PNGs were validated.

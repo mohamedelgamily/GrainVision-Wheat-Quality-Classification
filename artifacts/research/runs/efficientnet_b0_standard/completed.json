@@ -1,0 +1,10 @@
+{
+  "macro_f1": 0.6473036404033241,
+  "accuracy": 0.6897767332549941,
+  "fdk_recall": 0.5666666666666667,
+  "manual_review_below": 0.6878312230110168,
+  "training_validation_seconds": 59.53851317099907,
+  "architecture": "efficientnet_b0",
+  "view": "standard",
+  "best_epoch": 2
+}

@@ -1,0 +1,24 @@
+{
+  "macro_f1": 0.6033260705502106,
+  "accuracy": 0.6110458284371327,
+  "fdk_recall": 0.7666666666666667,
+  "manual_review_below": 0.7387028087594555,
+  "training_validation_seconds": 1.3913029940013075,
+  "features": [
+    "area_px",
+    "extent",
+    "perimeter_px",
+    "circularity",
+    "solidity",
+    "axis_ratio",
+    "major_spread_px",
+    "minor_spread_px",
+    "red_chromaticity",
+    "blue_chromaticity",
+    "relative_chroma_iqr",
+    "relative_lightness_iqr",
+    "relative_gradient_median",
+    "relative_gradient_p90",
+    "relative_local_contrast"
+  ]
+}

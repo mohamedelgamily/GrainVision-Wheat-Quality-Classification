@@ -10,7 +10,7 @@
 | Eligible benchmark | 883 | 976 | 248 | 2,107 |
 | Eligible total | 1,066 | 1,612 | 647 | 3,325 |
 
-**Cohort.** 3,923 image IDs match the publication’s labeled release. Exclude 246 alternate-belt captures and 352 development records sharing a benchmark accession prefix. Retain all remaining eligible records for acquisition. The two views count once. Previously scored images and their accession groups remain part of benchmark provenance as described in the [evaluation protocol](evaluation_protocol_wheatseedbelt.md).
+**Cohort.** 3,923 image IDs match the publication’s labeled release. Exclude 246 alternate-belt captures and 352 development records sharing a benchmark accession prefix. Retain all remaining eligible records for acquisition. The two views count once. Previously scored images and their accession groups remain part of benchmark provenance in the historical evidence. The new retrospective comparison reuses eligible observations under the [frozen research protocol](experiment_plan.md).
 
 **Intended use.** Packet-aware research on appearance labels from the same conveyor capture system. Packet names establish grouping within the study. Facility, harvest, true chemical composition, pathogen confirmation, viability, and commercial grade are outside this evaluation.
 

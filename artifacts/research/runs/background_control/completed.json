@@ -1,0 +1,13 @@
+{
+  "macro_f1": 0.2974775347712406,
+  "accuracy": 0.30552291421856637,
+  "fdk_recall": 0.680952380952381,
+  "manual_review_below": 1.01,
+  "training_validation_seconds": 0.09086891100014327,
+  "features": [
+    "background_red",
+    "background_green",
+    "background_blue",
+    "background_iqr"
+  ]
+}

@@ -19,7 +19,6 @@ __pycache__/
 /restored_runtime/
 /mlruns/
 /mlartifacts/
-/reports/
 /review/
 /artifacts/expanded/*_features.csv
 *.npy
@@ -28,3 +27,14 @@ __pycache__/
 *.sqlite
 *.sqlite-*
 !/native_runtime/tracking.sqlite
+
+private/
+.env
+.mlflow/
+mlflow.db
+/tracking/
+/deliverables/
+/publication/
+/submission/
+!/artifacts/expanded/development_features.csv
+!/artifacts/expanded/test_features.csv

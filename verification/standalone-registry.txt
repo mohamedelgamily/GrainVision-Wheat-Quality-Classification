@@ -1,0 +1,3 @@
+GrainVisionAppearance @champion v1 resnet18_neutral (f67669446d3f4e56acbf024ffb5ef346) matches the exact native checkpoint tensors.
+GrainVisionAppearance @challenger v2 resnet18_standard (c4730676cc204d81b71560a9fb414a53) matches the exact native checkpoint tensors.
+Existing nine-run SQLite store preserved byte-for-byte. SHA-256 33a5cbe7ad9ceb1b00570d73e33975f077544dfcf5ca60cf8de95e29e64f9f19
